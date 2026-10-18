@@ -12,7 +12,7 @@ Teclado: WASD/setas, Espaço para salto/drift, E para item, Escape para pausa. C
 
 O botão **Modo local** abre uma página com duas opções: entrar em uma sala escaneando o QR da TV, ou criar uma sala com comandos copiáveis para Termux e Ubuntu. Um celular Android com Termux pode hospedar; não é obrigatório ter PC. O navegador não executa os comandos sozinho.
 
-Na Copa, a ordem é Rio → Paris → Times Square; as voltas e a velocidade escolhidas valem para todas as etapas. Na corrida rápida, o mestre escolhe uma das três pistas.
+Na Copa, a ordem é Rio → Paris → Times Square → Roma; as voltas e a velocidade escolhidas valem para todas as etapas. Na corrida rápida, o mestre escolhe uma das quatro pistas.
 
 1. Baixe o repositório e abra esta pasta em um computador com Node.js 22 ou mais recente. No Termux: `pkg install nodejs`.
 2. Execute `npm ci`, depois `npm start`. No Windows também pode executar `iniciar-local.bat`; Linux/Termux: `sh iniciar-local.sh`.
@@ -57,3 +57,7 @@ Voltar à sala mantém os participantes. Para zerar vagas e trocar o jogador 1, 
 Execute `npm test` para testes de corrida, itens, entradas, cenários, persistência e protocolo local. Os testes de oito entradas usam um piloto automatizado na interface de controle para verificar conclusão e checkpoints; não substituem uma sessão com oito pessoas.
 
 Ainda é necessário validar aparência e desempenho em TV/celulares reais, controles Bluetooth/USB físicos, áudio e HTTPS em cada navegador. Oito câmeras aumentam a carga gráfica; o modo TV usa qualidade baixa. Não há garantia de 30/60 FPS em aparelhos intermediários com oito telas. O modo local não tem personalização de posição dos botões ou remapeamento próprio; usa o mapeamento padrão acima. A configuração avançada permanece no modo normal.
+
+## Atualização visual 1.3
+
+Roma / Copa Imperial é a quarta etapa, com circuito próprio, Coliseu, arco de pedra e pinheiros. Disponível na Copa Mundial, corrida rápida, contra o tempo e modo local. Os karts receberam faróis, escapamentos e acabamento de carroceria; a seleção de pistas e o menu móvel têm mais espaço.

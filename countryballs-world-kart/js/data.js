@@ -17,7 +17,10 @@ export const TRACKS=[
  ramps:[.41,.78],boosts:[.22],shortcuts:[[.57,.64]],items:[.10,.30,.55,.81]},
  {id:'nyc',city:'Times Square',country:'NOVA YORK • EUA',name:'Copa das Luzes',tag:'A CIDADE É SUA PISTA',desc:'Neon, táxis em movimento e esquinas fechadas no coração de Manhattan.',level:'Avançado',icon:'ϟ',color:'#c7a4ff',sky:0x121c42,ground:0x283249,road:0x35415d,width:11,
  points:[[0,0],[0,75],[26,103],[79,100],[99,76],[98,31],[57,13],[62,-28],[117,-49],[105,-98],[56,-110],[23,-80],[-30,-98],[-53,-55],[-35,-14]],
- ramps:[.24,.69],boosts:[.12,.46,.82],shortcuts:[[.55,.62]],items:[.08,.31,.54,.78]}
+ ramps:[.24,.69],boosts:[.12,.46,.82],shortcuts:[[.55,.62]],items:[.08,.31,.54,.78]},
+ {id:'roma',city:'Roma',country:'ITÁLIA',name:'Copa Imperial',tag:'TODOS OS CAMINHOS LEVAM À PISTA',desc:'Contorne o Coliseu entre pinheiros, arcos de pedra e curvas douradas. Uma reta veloz e um desvio pelas ruínas.',level:'Intermediário',icon:'✦',color:'#ffce85',sky:0xf1c79e,ground:0x9aab7b,road:0x786c63,width:13,
+ points:[[0,0],[0,78],[38,127],[112,135],[160,91],[153,36],[112,12],[145,-38],[115,-106],[43,-125],[-25,-95],[-53,-42],[-33,-10]],
+ ramps:[.34],boosts:[.12,.69],shortcuts:[[.48,.56]],items:[.09,.30,.56,.82]}
 ];
 export const ITEMS=[
  {id:'turbo',icon:'🚀',name:'Turbo Mundial',color:'#a7f16a',hint:'Velocidade extra por 2,3 s.'},
