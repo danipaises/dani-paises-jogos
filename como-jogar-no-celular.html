@@ -24,7 +24,7 @@
     <h1>Como jogar no celular</h1>
     <nav aria-label="Modos de jogo">
       <a href="#navegador">No navegador</a>
-      <a href="#rabisca">Rabisca Aí!</a>
+      <a href="#rabisca">Games Países Local</a>
       <a href="#countryballs">Countryballs na TV</a>
     </nav>
 
@@ -35,41 +35,28 @@
     </section>
 
     <section id="rabisca">
-      <h2>Rabisca Aí! · 10 jogos na rede local</h2>
-      <p>Desenho e adivinhação, Quiz, Corrida, Blefe, Mímica, Batalha de palavras, Memória, Desafios musicais, Caça ao tesouro e Votação divertida.</p>
+      <h2>Games Países Local · 12 jogos na rede local</h2>
+      <p>Desenho e adivinhação, Quiz, Corrida, Blefe, Mímica, Batalha de palavras, Memória, Desafios musicais, Caça ao tesouro e Votação divertida, além de Countryballs World Kart e Dani Países Fighter.</p>
       <ol>
-        <li>No Android que vai hospedar, <a href="https://github.com/termux/termux-app#installation">instale o Termux</a> e <a class="button" href="./rabisca-ai.zip" download>baixe o Rabisca Aí!</a> na pasta Downloads. Se o navegador renomear o ZIP, ajuste o nome no comando abaixo.</li>
-        <li>Abra o Termux. Execute <code>termux-setup-storage</code> e permita o acesso aos arquivos. Depois rode:
-          <pre>pkg install nodejs unzip
-cd ~
-unzip -n ~/storage/downloads/rabisca-ai.zip
-cd rabisca-ai
-sh iniciar.sh</pre>
-        </li>
-        <li>Deixe o Termux aberto. No navegador do mesmo aparelho, abra <a href="http://127.0.0.1:3000/jogos">http://127.0.0.1:3000/jogos</a> e toque em <strong>Assumir tela anfitriã</strong>.</li>
+        <li>No Android que vai hospedar, <a href="https://github.com/termux/termux-app#installation">instale o Termux</a>. Com internet, abra-o e execute este único comando:
+          <pre>pkg install -y curl &amp;&amp; curl -fsSL https://jogos.danipaises.com.br/instalar-games-paises.sh | sh</pre>
+          O instalador baixa a coletânea, instala as dependências necessárias e abre o menu. Também é possível <a href="./games-paises-local.zip" download>baixar o ZIP</a> manualmente.</li>
+        <li>No menu, escolha <strong>1</strong> para a sala de dez jogos. Deixe o Termux aberto. No navegador do mesmo aparelho, abra <a href="http://127.0.0.1:3000/jogos">http://127.0.0.1:3000/jogos</a> e toque em <strong>Assumir tela anfitriã</strong>.</li>
         <li>Conecte os outros celulares, inclusive iPhones, ao mesmo Wi-Fi. Escaneie com a câmera o QR da sala ou digite o endereço de <strong>Controle</strong> exibido no Termux. Escolha o jogo na tela anfitriã. Se o QR ou o endereço de controle mostrar localhost, 127.0.0.1 ou um IP de outra rede, consulte o IPv4 do aparelho anfitrião nas configurações do Wi-Fi e abra <code>http://IP-DO-ANFITRIAO:3000/jogos</code> na tela anfitriã. O QR usará esse IP. No jogo de desenho, use o QR do próprio desenho.</li>
       </ol>
-      <p>O comando preserva arquivos já existentes em <code>~/rabisca-ai</code>; para instalar uma versão nova, renomeie essa pasta antes de extrair. Depois da instalação, a sala funciona sem internet. Se a porta 3000 estiver ocupada, rode <code>sh iniciar.sh 3001</code> e use a porta 3001 no navegador. Para encerrar, pressione Ctrl+C no Termux.</p>
+      <p>Cada instalação cria uma pasta e um atalho com nome livre, preservando instalações e atalhos anteriores. Instale o Termux:Widget da mesma fonte e assinatura do Termux, adicione seu widget pela tela inicial do Android e selecione <strong>Games Paises Local</strong>. O instalador não instala o aplicativo nem adiciona o widget automaticamente. O atalho abre uma sessão interativa; mantenha-a ativa, pois o Android pode encerrar processos em segundo plano. Depois da instalação, a sala funciona sem internet. Se a porta 3000 estiver ocupada, rode <code>sh iniciar.sh 3001</code> e use a porta 3001 no navegador. Para encerrar, pressione Ctrl+C no Termux. Depois, execute <code>sh iniciar.sh</code> novamente para escolher outro jogo.</p>
     </section>
 
     <section id="countryballs">
       <h2>Countryballs na TV com celulares como controles</h2>
-      <p>Use um Android com Termux como servidor. O download inicial precisa de internet. Instale os runtimes e baixe o portal uma vez:</p>
-      <pre>pkg install git nodejs python
-cd ~
-git clone https://github.com/danipaises/dani-paises-jogos.git</pre>
+      <p>O mesmo ZIP acima já inclui os dois jogos e suas dependências. Após a instalação, inicie pelo widget ou pela pasta criada (o nome pode ter um sufixo numérico):</p>
+      <pre>cd ~/games-paises-local
+sh iniciar.sh</pre>
       <h3>Countryballs World Kart · até 8 corredores</h3>
-      <p>Com Node.js 22 ou mais recente, execute no Termux:</p>
-      <pre>cd ~/dani-paises-jogos/countryballs-world-kart
-npm ci
-npm start</pre>
-      <p>Abra o link <strong>TV</strong> que o terminal mostrar (porta 8080). Use o link com o IP do Wi-Fi para que o QR funcione em outros aparelhos. Reserve o link de TV para quem organiza e compartilhe o QR da sala. O primeiro celular a entrar escolhe a corrida e inicia.</p>
+      <p>Escolha <strong>2</strong>. Abra o link <strong>TV</strong> exibido no terminal (porta 8080), usando o IP do Wi-Fi. Reserve esse link para quem organiza; os jogadores escaneiam o QR da sala. O primeiro celular escolhe e inicia a corrida.</p>
       <h3>Dani Países Fighter · até 4 lutadores por partida</h3>
-      <p>Com Python 3.10 ou mais recente, execute:</p>
-      <pre>cd ~/dani-paises-jogos/dani-paises-fighter
-python3 local/server.py</pre>
-      <p>Abra o link <strong>TELA PRINCIPAL</strong> que o terminal mostrar (porta 8765). Os outros celulares escaneiam o QR exibido na tela. O primeiro a entrar usa <strong>Organizar</strong> para iniciar. Use o celular na horizontal.</p>
-      <p>Abra a tela principal num navegador conectado à TV ou espelhe a tela. Mantenha os celulares no mesmo Wi-Fi e o Termux aberto. Se o QR usar <code>localhost</code> ou <code>127.0.0.1</code>, verifique o IPv4 do servidor nas configurações do Wi-Fi. No Kart, substitua <code>localhost</code> no link de TV pelo IPv4 do servidor, mantendo o restante do endereço. No Fighter, reinicie com <code>python3 local/server.py --ip IP-DO-SERVIDOR</code>. Redes de convidados podem impedir a conexão entre aparelhos. As salas foram projetadas para partidas na rede local.</p>
+      <p>Escolha <strong>3</strong>. Abra o link <strong>TELA PRINCIPAL</strong> exibido no terminal (porta 8765). Os celulares escaneiam o QR; o primeiro a entrar usa <strong>Organizar</strong>. Use o celular na horizontal.</p>
+      <p>Abra a tela principal num navegador conectado à TV ou espelhe a tela. Mantenha os celulares no mesmo Wi-Fi e o Termux aberto. Se o QR usar <code>localhost</code> ou <code>127.0.0.1</code>, verifique o IPv4 do servidor nas configurações do Wi-Fi. No Kart, substitua <code>localhost</code> no link de TV pelo IPv4 do servidor, mantendo o restante do endereço. No Fighter, reinicie com <code>sh iniciar.sh fighter --ip IP-DO-SERVIDOR</code>. Redes de convidados podem impedir a conexão entre aparelhos. As salas foram projetadas para partidas na rede local.</p>
     </section>
   </main>
 </body>
