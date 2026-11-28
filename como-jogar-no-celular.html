@@ -40,23 +40,31 @@
       <ol>
         <li>No Android que vai hospedar, <a href="https://github.com/termux/termux-app#installation">instale o Termux</a>. Com internet, abra-o e execute este único comando:
           <pre>pkg install -y curl &amp;&amp; curl -fsSL https://jogos.danipaises.com.br/instalar-games-paises.sh | sh</pre>
-          O instalador baixa a coletânea, instala as dependências necessárias e abre o menu. Também é possível <a href="./games-paises-local.zip" download>baixar o ZIP</a> manualmente.</li>
-        <li>No menu, escolha <strong>1</strong> para a sala de dez jogos. Deixe o Termux aberto. No navegador do mesmo aparelho, abra <a href="http://127.0.0.1:3000/jogos">http://127.0.0.1:3000/jogos</a> e toque em <strong>Assumir tela anfitriã</strong>.</li>
+          O instalador baixa a coletânea, instala as dependências necessárias e inicia o painel local. Também é possível <a href="./games-paises-local.zip" download>baixar o ZIP</a> manualmente.</li>
+        <li>Deixe o Termux aberto. No navegador do mesmo aparelho, abra <a href="http://127.0.0.1:3000/jogos">http://127.0.0.1:3000/jogos</a> e toque em <strong>Assumir tela anfitriã</strong>.</li>
         <li>Conecte os outros celulares, inclusive iPhones, ao mesmo Wi-Fi. Escaneie com a câmera o QR da sala ou digite o endereço de <strong>Controle</strong> exibido no Termux. Escolha o jogo na tela anfitriã. Se o QR ou o endereço de controle mostrar localhost, 127.0.0.1 ou um IP de outra rede, consulte o IPv4 do aparelho anfitrião nas configurações do Wi-Fi e abra <code>http://IP-DO-ANFITRIAO:3000/jogos</code> na tela anfitriã. O QR usará esse IP. No jogo de desenho, use o QR do próprio desenho.</li>
       </ol>
-      <p>Cada instalação cria uma pasta e um atalho com nome livre, preservando instalações e atalhos anteriores. Instale o Termux:Widget da mesma fonte e assinatura do Termux, adicione seu widget pela tela inicial do Android e selecione <strong>Games Paises Local</strong>. O instalador não instala o aplicativo nem adiciona o widget automaticamente. O atalho abre uma sessão interativa; mantenha-a ativa, pois o Android pode encerrar processos em segundo plano. Depois da instalação, a sala funciona sem internet. Se a porta 3000 estiver ocupada, rode <code>sh iniciar.sh 3001</code> e use a porta 3001 no navegador. Para encerrar, pressione Ctrl+C no Termux. Depois, execute <code>sh iniciar.sh</code> novamente para escolher outro jogo.</p>
+      <ul>
+        <li><strong>Batalha de Palavras</strong> tem 28 combinações de categoria e letra, mural na TV e pontos por sequência rápida.</li>
+        <li><strong>Memória</strong> tem quatro temas e tabuleiros de 6, 8 ou 10 pares. Quem acerta continua jogando.</li>
+        <li><strong>Desafios Musicais</strong> tem 28 desafios. Toque em <strong>Ouvir desafio</strong> na TV ou no celular para ativar o áudio. São até três audições por rodada em cada controle e na TV.</li>
+        <li><strong>Caça ao Tesouro</strong> tem 10 expedições. Siga o mapa na TV e peça uma dica pelo celular se precisar. Usar a dica custa dois pontos daquela etapa.</li>
+        <li><strong>Votação Divertida</strong> tem 32 dilemas com voto secreto. A TV mostra as porcentagens na revelação, com bônus para quem votou numa opção mais popular.</li>
+      </ul>
+      <p>Em Batalha de Palavras, Desafios Musicais e Votação Divertida, escolha de 1 a 10 rodadas. Use <strong>Próxima rodada</strong> na tela anfitriã após cada revelação.</p>
+      <p>Cada instalação cria uma pasta e um atalho com nome livre, preservando instalações e atalhos anteriores. Instale o Termux:Widget da mesma fonte e assinatura do Termux, adicione seu widget pela tela inicial do Android e selecione <strong>Games Paises Local</strong>. O instalador não instala o aplicativo nem adiciona o widget automaticamente. O atalho abre uma sessão interativa; mantenha-a ativa, pois o Android pode encerrar processos em segundo plano. Depois da instalação, a sala funciona sem internet. Se a porta 3000 estiver ocupada, rode <code>sh iniciar.sh 3001</code> e use a porta 3001 no navegador. Para encerrar, pressione Ctrl+C no Termux. Para iniciar de novo, execute <code>sh iniciar.sh</code>.</p>
     </section>
 
     <section id="countryballs">
       <h2>Countryballs na TV com celulares como controles</h2>
-      <p>O mesmo ZIP acima já inclui os dois jogos e suas dependências. Após a instalação, inicie pelo widget ou pela pasta criada (o nome pode ter um sufixo numérico):</p>
+      <p>O ZIP inclui os dois jogos e suas dependências. Inicie o painel pelo widget ou pela pasta criada, que pode ter um sufixo numérico.</p>
       <pre>cd ~/games-paises-local
 sh iniciar.sh</pre>
       <h3>Countryballs World Kart · até 8 corredores</h3>
-      <p>Escolha <strong>2</strong>. Abra o link <strong>TV</strong> exibido no terminal (porta 8080), usando o IP do Wi-Fi. Reserve esse link para quem organiza; os jogadores escaneiam o QR da sala. O primeiro celular escolhe e inicia a corrida.</p>
+      <p>No painel <code>/jogos</code>, escolha <strong>Countryballs World Kart</strong>. Escaneie o QR exibido dentro do jogo. O primeiro celular escolhe a pista e inicia a corrida.</p>
       <h3>Dani Países Fighter · até 4 lutadores por partida</h3>
-      <p>Escolha <strong>3</strong>. Abra o link <strong>TELA PRINCIPAL</strong> exibido no terminal (porta 8765). Os celulares escaneiam o QR; o primeiro a entrar usa <strong>Organizar</strong>. Use o celular na horizontal.</p>
-      <p>Abra a tela principal num navegador conectado à TV ou espelhe a tela. Mantenha os celulares no mesmo Wi-Fi e o Termux aberto. Se o QR usar <code>localhost</code> ou <code>127.0.0.1</code>, verifique o IPv4 do servidor nas configurações do Wi-Fi. No Kart, substitua <code>localhost</code> no link de TV pelo IPv4 do servidor, mantendo o restante do endereço. No Fighter, reinicie com <code>sh iniciar.sh fighter --ip IP-DO-SERVIDOR</code>. Redes de convidados podem impedir a conexão entre aparelhos. As salas foram projetadas para partidas na rede local.</p>
+      <p>No painel <code>/jogos</code>, escolha <strong>Dani Países Fighter</strong>. Escaneie o QR da tela principal do jogo. O primeiro celular a entrar usa <strong>Organizar</strong>. Use o celular na horizontal.</p>
+      <p>Use <strong>Voltar aos 12 jogos</strong> para encerrar a sala do Kart ou do Fighter e escolher outro jogo. Se o QR mostrar um endereço incorreto, abra o painel pelo IPv4 do anfitrião na rede Wi-Fi. Redes de convidados podem impedir a conexão entre aparelhos.</p>
     </section>
   </main>
 </body>

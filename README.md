@@ -6,11 +6,11 @@ Na raiz do checkout, execute `python3 -m http.server 8000 --bind 127.0.0.1` e
 abra `http://127.0.0.1:8000/`. O portal e os jogos de navegador usam arquivos
 estáticos. Alguns jogos carregam dependências externas.
 
-O botão **Como jogar no celular** reúne a instalação dos três servidores de
-rede local. O ZIP **Games Países Local** (`games-paises-local.zip`) reúne os dez jogos da sala, Countryballs World Kart e Dani Países Fighter e deve ser atualizado
-com `python3 empacotar-portal.py ../dani-paises-jogos`, a partir do projeto
-`jogo-desenho`, quando a sala mudar. O ZIP é um download estático e o usuário
-inicia a sala no Termux.
+O botão **Como jogar no celular** explica como instalar o **Games Países Local** no Termux. Abra `http://localhost:3000/jogos` no aparelho que hospeda para escolher e iniciar qualquer um dos **12 jogos** pelo navegador, incluindo Rabisca Aí!, Countryballs World Kart e Dani Países Fighter. Os celulares na mesma rede usam o QR da sala ou o QR exibido pelo próprio jogo.
+
+Batalha de Palavras, Desafios Musicais e Votação Divertida têm partidas de várias rodadas. Memória oferece quatro temas e três tabuleiros. Caça ao Tesouro tem dez expedições com dicas privadas e mapa de progresso na TV.
+
+Para atualizar os downloads, execute `python3 empacotar-portal.py ../dani-paises-jogos` a partir do projeto `jogo-desenho`.
 
 O link antigo `rabisca-ai.zip` continua disponível e preserva a pasta `rabisca-ai` para comandos antigos.
 

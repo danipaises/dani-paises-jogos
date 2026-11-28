@@ -56,5 +56,5 @@ trap - EXIT HUP INT TERM
 # Quando o instalador é recebido por pipe, leia a escolha no terminal real.
 if [ -t 0 ]; then exec sh "$destination/iniciar.sh"; fi
 if [ -r /dev/tty ] && ( : < /dev/tty ) 2>/dev/null; then exec sh "$destination/iniciar.sh" < /dev/tty; fi
-printf 'Sem terminal interativo: iniciando a sala de dez jogos.\n'
-exec sh "$destination/iniciar.sh" sala
+printf 'Sem terminal interativo: iniciando o painel de 12 jogos.\n'
+exec sh "$destination/iniciar.sh"
