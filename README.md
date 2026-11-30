@@ -6,7 +6,7 @@ Na raiz do checkout, execute `python3 -m http.server 8000 --bind 127.0.0.1` e
 abra `http://127.0.0.1:8000/`. O portal e os jogos de navegador usam arquivos
 estáticos. Alguns jogos carregam dependências externas.
 
-O botão **Como jogar no celular** explica como instalar o **Games Países Local** no Termux. Abra `http://localhost:3000/jogos` no aparelho que hospeda para escolher e iniciar qualquer um dos **12 jogos** pelo navegador, incluindo Rabisca Aí!, Countryballs World Kart e Dani Países Fighter. Os celulares na mesma rede usam o QR da sala ou o QR exibido pelo próprio jogo.
+O botão **Como jogar no celular** explica como instalar o **Games Países Local** no Termux. No aparelho anfitrião, abra `http://127.0.0.1:3000/` para acessar o painel dos **12 jogos**, incluindo Rabisca Aí!, Countryballs World Kart e Dani Países Fighter. A rota `/jogos` continua abrindo o mesmo painel. Cada jogo tem um **Menu Próprio** com regras, dicas e opções para iniciar. Os celulares na mesma rede usam o QR da sala ou o QR exibido pelo próprio jogo.
 
 Batalha de Palavras, Desafios Musicais e Votação Divertida têm partidas de várias rodadas. Memória oferece quatro temas e três tabuleiros. Caça ao Tesouro tem dez expedições com dicas privadas e mapa de progresso na TV.
 

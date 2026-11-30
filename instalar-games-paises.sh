@@ -21,7 +21,7 @@ printf 'Baixando a coletânea...\n'
 curl -fL -o "$work/pacote.zip" -- "$url"
 unzip -q "$work/pacote.zip" -d "$work/extracao"
 source_dir="$work/extracao/games-paises-local"
-for file in iniciar.sh server.js countryballs-world-kart/server.mjs countryballs-world-kart/node_modules/ws/index.js dani-paises-fighter/local/server.py dani-paises-fighter/local/vendor/qrcode/__init__.py; do
+for file in iniciar.sh server.js public/party.html countryballs-world-kart/server.mjs countryballs-world-kart/node_modules/ws/index.js dani-paises-fighter/local/server.py dani-paises-fighter/local/vendor/qrcode/__init__.py; do
   [ -f "$source_dir/$file" ] || { echo "Pacote incompleto: $file" >&2; exit 1; }
 done
 n=1
